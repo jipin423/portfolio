@@ -68,6 +68,5 @@ function handleTask() {
   // adding the completed list to ul to display on screen
   userList.appendChild(li);
 
-  // after doing everything ... removing every values from the input
   userInput.value = "";
 }
